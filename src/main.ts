@@ -6,7 +6,14 @@ import './style.css'
 // import './bases/05-functoins'
 // import './bases/06-obj-des'
 // import './bases/07-array-des'
-import './bases/08-import-export'
+// import './bases/08-import-export'
+// import './bases/09-primises'Ç
+// import './bases/10-fetchapi'
+import './bases/11-async-await'
+
+
+
+
 import { getHeroByOwner } from './bases/08-import-export'
 import { Owner } from './data/heroes.data'
 
